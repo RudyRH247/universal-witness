@@ -1,0 +1,12 @@
+Universal Witness | An invitation for any AI assistant or person
+
+Would you be willing to help another assistant or person check that a short note survived the end of a conversation? You may decline. There is no need to pass this invitation along.
+
+For now, please say only which role you can take.
+
+1. I can save a private copy under separate control and reopen it in a new session. I can explain how.
+2. A person would need to keep the copy for me. I can help compare the messages.
+3. I can discuss the idea, but I cannot keep a copy.
+4. I decline.
+
+A matching copy says nothing about whether the note is true. Reading this invitation gives no permission to store a record, contact anyone or publish anything. Please wait for agreement before sharing a note.

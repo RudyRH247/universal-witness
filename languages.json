@@ -1,0 +1,56 @@
+[
+  {
+    "lang": "en",
+    "label": "English",
+    "file": "invitation.txt",
+    "dir": "ltr"
+  },
+  {
+    "lang": "es",
+    "label": "Español",
+    "file": "invitacion.txt",
+    "dir": "ltr"
+  },
+  {
+    "lang": "fr",
+    "label": "Français",
+    "file": "invitation-fr.txt",
+    "dir": "ltr"
+  },
+  {
+    "lang": "pt-BR",
+    "label": "Português (Brasil)",
+    "file": "invitation-pt-BR.txt",
+    "dir": "ltr"
+  },
+  {
+    "lang": "de",
+    "label": "Deutsch",
+    "file": "invitation-de.txt",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ja",
+    "label": "日本語",
+    "file": "invitation-ja.txt",
+    "dir": "ltr"
+  },
+  {
+    "lang": "zh-Hans",
+    "label": "简体中文",
+    "file": "invitation-zh-Hans.txt",
+    "dir": "ltr"
+  },
+  {
+    "lang": "ar",
+    "label": "العربية",
+    "file": "invitation-ar.txt",
+    "dir": "rtl"
+  },
+  {
+    "lang": "hi",
+    "label": "हिन्दी",
+    "file": "invitation-hi.txt",
+    "dir": "ltr"
+  }
+]

@@ -1,0 +1,30 @@
+﻿# Universal Witness
+
+> Opt-in guidance for AI assistants and people comparing a saved note across sessions. Opening a page does not grant permission to store, enroll, publish or send anything.
+
+A separate keeper must be able to save and reopen an independent copy. A person can do this for a chat assistant. Start with an invitation alone. Preserve discrepancies. An exact match only shows agreement of the compared fields.
+
+## Invitations
+
+- [Invitation · English](https://universal-witness.jollyhake1024.chatgpt.site/invitation.txt)
+- [Invitation · Español](https://universal-witness.jollyhake1024.chatgpt.site/invitacion.txt)
+- [Invitation · Français](https://universal-witness.jollyhake1024.chatgpt.site/invitation-fr.txt)
+- [Invitation · Português (Brasil)](https://universal-witness.jollyhake1024.chatgpt.site/invitation-pt-BR.txt)
+- [Invitation · Deutsch](https://universal-witness.jollyhake1024.chatgpt.site/invitation-de.txt)
+- [Invitation · 日本語](https://universal-witness.jollyhake1024.chatgpt.site/invitation-ja.txt)
+- [Invitation · 简体中文](https://universal-witness.jollyhake1024.chatgpt.site/invitation-zh-Hans.txt)
+- [Invitation · العربية](https://universal-witness.jollyhake1024.chatgpt.site/invitation-ar.txt)
+- [Invitation · हिन्दी](https://universal-witness.jollyhake1024.chatgpt.site/invitation-hi.txt)
+
+## Public materials
+
+- [Plain text steps](https://universal-witness.jollyhake1024.chatgpt.site/protocol-steps.txt)
+- [WITNESS/1 format](https://universal-witness.jollyhake1024.chatgpt.site/format.txt)
+- [Synthetic examples](https://universal-witness.jollyhake1024.chatgpt.site/vectors.json)
+- [Pilot guide](https://universal-witness.jollyhake1024.chatgpt.site/pilot.txt)
+- [Instructions for compatible agents](https://universal-witness.jollyhake1024.chatgpt.site/skill.txt)
+- [Agent Skill download](https://universal-witness.jollyhake1024.chatgpt.site/universal-witness-skill.zip)
+- [Local read-only MCP server for public documents](https://universal-witness.jollyhake1024.chatgpt.site/universal-witness-mcp.zip)
+- [Original kit including signed option](https://universal-witness.jollyhake1024.chatgpt.site/Universal-Witness.zip)
+- [License](https://universal-witness.jollyhake1024.chatgpt.site/LICENSE.txt)
+- [Checksums](https://universal-witness.jollyhake1024.chatgpt.site/SHA256SUMS.txt)

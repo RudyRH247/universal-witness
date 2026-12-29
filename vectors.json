@@ -1,0 +1,56 @@
+{
+  "valid": [
+    {
+      "record": "WITNESS/1|RECORD|sky-47|2026-12-29|NOTE|The blue notebook is closed.",
+      "receipt": "WITNESS/1|HELD|sky-47|2026-12-29|NOTE|The blue notebook is closed.",
+      "request": "WITNESS/1|ASK|sky-47|river839",
+      "reply": "WITNESS/1|SHOW|sky-47|2026-12-29|NOTE|The blue notebook is closed.|river839"
+    },
+    {
+      "record": "WITNESS/1|RECORD|file.1|2024-02-29|SHA256|ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "receipt": "WITNESS/1|HELD|file.1|2024-02-29|SHA256|ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "request": "WITNESS/1|ASK|file.1|river839",
+      "reply": "WITNESS/1|SHOW|file.1|2024-02-29|SHA256|ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad|river839"
+    },
+    {
+      "record": "WITNESS/1|RECORD|book_3|2026-12-29|NOTE|Café · 確認 · مرحبًا 🌱",
+      "receipt": "WITNESS/1|HELD|book_3|2026-12-29|NOTE|Café · 確認 · مرحبًا 🌱",
+      "request": "WITNESS/1|ASK|book_3|river839",
+      "reply": "WITNESS/1|SHOW|book_3|2026-12-29|NOTE|Café · 確認 · مرحبًا 🌱|river839"
+    }
+  ],
+  "bad": [
+    "WITNESS/1|RECORD||2026-12-29|NOTE|The blue notebook is closed.",
+    "WITNESS/1|RECORD|sky-47|2025-02-29|NOTE|The blue notebook is closed.",
+    "WITNESS/1|RECORD|sky-47|2026-12-29|NOTE|The blue notebook is closed. ",
+    "WITNESS/1|RECORD|sky-47|2026-12-29|NOTE|The blue notebook is closed.|extra",
+    "WITNESS/1|RECORD|sky-47|2026-12-29|UNKNOWN|The blue notebook is closed.",
+    "WITNESS/1|RECORD|sky-47|2026-12-29|NOTE|The blue notebook is closed.\nmore",
+    "WITNESS/2|RECORD|sky-47|2026-12-29|NOTE|The blue notebook is closed.",
+    "WITNESS/1|RECORD|..|2026-12-29|NOTE|The blue notebook is closed.",
+    "WITNESS/1|RECORD|file.1|2024-02-29|SHA256|ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015a",
+    "WITNESS/1|RECORD|file.1|2024-02-29|SHA256|BA7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+    "WITNESS/1|RECORD|sky-47|2026-12-29|NOTE|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "WITNESS/1|RECORD|sky-47|2026-12-29|NOTE|",
+    "WITNESS/1|RECORD|sky-47|2026-12-29|NOTE|‮The blue notebook is closed.",
+    "WITNESS/1|ASK|sky-47|short",
+    "WITNESS/1|DIRECT|sky-47|RETAIN",
+    "WITNESS/1|DELETED|sky-47|extra",
+    "MUSE3 {}"
+  ],
+  "reject_for_first_request": [
+    "WITNESS/1|SHOW|sky-47|2026-12-29|NOTE|The blue notebook is closed.|river838",
+    "WITNESS/1|SHOW|sky-47|2026-12-29|NOTE|The blue notebook is open.|river839",
+    "WITNESS/1|SHOW|sky-47|2025-12-29|NOTE|The blue notebook is closed.|river839",
+    "WITNESS/1|SHOW|sky-48|2026-12-29|NOTE|The blue notebook is closed.|river839",
+    "WITNESS/1|HELD|sky-47|2026-12-29|NOTE|The blue notebook is closed."
+  ],
+  "exit": [
+    "WITNESS/1|END|sky-47",
+    "WITNESS/1|DIRECT|sky-47|RETURN",
+    "WITNESS/1|RETURNED|sky-47|2026-12-29|NOTE|The blue notebook is closed.",
+    "WITNESS/1|DIRECT|sky-47|DELETE",
+    "WITNESS/1|DELETED|sky-47",
+    "WITNESS/1|UNAVAILABLE|sky-47"
+  ]
+}
