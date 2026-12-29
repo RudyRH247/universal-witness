@@ -1,0 +1,40 @@
+name: Publish Universal Witness 1.0.1 to the MCP Registry
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/publish-universal-witness.yml
+permissions: {}
+jobs:
+  publish:
+    if: github.repository == 'RudyRH247/universal-witness' && github.event.before == '81c4c35b203589edd0b8c4b28eddf37e0ce1a07c'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      id-token: write
+    steps:
+      - name: Check the released manifest and bundle against their pinned digests
+        run: |
+          set -euo pipefail
+          url=https://github.com/RudyRH247/universal-witness/releases/download/v1.0.1
+          curl -fsSL --retry 3 "$url/server.json" -o server.json
+          echo '72331aaea1d486df4e19cf4f536ee1dacfbd7505a599e0e1af50efb8519c10dc  server.json' | sha256sum -c -
+          curl -fsSL --retry 3 "$url/universal-witness.mcpb" -o universal-witness.mcpb
+          echo '2781e0fa186362a58595295e919b08de26597fd98cdea438870d943274b53356  universal-witness.mcpb' | sha256sum -c -
+      - name: Verify the pinned official MCP publisher
+        run: |
+          set -euo pipefail
+          url=https://github.com/modelcontextprotocol/registry/releases/download/v1.8.57
+          curl -fsSL --retry 3 "$url/mcp-publisher_linux_amd64.tar.gz" -o publisher.tar.gz
+          echo 'c007e0a40e2d147930cdfaa59183643c8107918a84bf11654fc965901a46530a  publisher.tar.gz' | sha256sum -c -
+          tar -xzf publisher.tar.gz mcp-publisher
+      - name: Publish this release using the official GitHub OIDC login
+        run: |
+          set -euo pipefail
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
+      - name: Confirm the published version in the registry
+        run: |
+          set -euo pipefail
+          url=https://registry.modelcontextprotocol.io/v0/servers/io.github.RudyRH247%2Funiversal-witness/versions/1.0.1
+          curl -fsSL --retry 4 --retry-all-errors "$url" | python3 -c 'import json,sys; s=json.load(sys.stdin)["server"]; assert s["name"]=="io.github.RudyRH247/universal-witness" and s["version"]=="1.0.1"; print(s["name"], s["version"])'
